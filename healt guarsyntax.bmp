@@ -1,0 +1,23 @@
+cd C:\Users\rishi\healthguard-ai\backend
+py -m uvicorn main:app --reload --port 8000
+
+
+
+
+
+
+cd C:\Users\rishi\healthguard-ai\frontend
+npm run dev
+
+
+
+
+
+
+
+
+
+
+make 2 files on csv or termils
+
+
